@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeep Reveal | Engineered to Evolve</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <span class="loader-text">INITIALIZING SYSTEMS</span>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Glass Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-logo">THAR.EV</div>
+        <div class="nav-links">
+            <a href="#" class="active">Discover</a>
+            <a href="#">Specs</a>
+            <a href="#">Gallery</a>
+        </div>
+        <button class="nav-cta">Pre-Order</button>
+        <div class="mobile-menu-btn">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Main Canvas -->
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Scroll Spacer to create scroll height -->
+    <div class="scroll-spacer"></div>
+
+    <!-- Text Overlays -->
+    <div class="overlay-container">
+        <h1 class="hero-text" id="text-1">Engineered to Evolve.</h1>
+        <h1 class="hero-text" id="text-2">Disassemble.</h1>
+        <h1 class="hero-text" id="text-3">Rebuild.</h1>
+        <h1 class="hero-text" id="text-4">Power Reimagined.</h1>
+    </div>
+
+    <!-- Content Section (Scrolls over the canvas) -->
+    <div class="content-section">
+
+        <!-- Feature Highlights -->
+        <section class="features">
+            <div class="feature-card">
+                <h3>True 4x4</h3>
+                <p>Conquer any terrain with the legendary 4-wheel drive system, engineered for the unknown.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Aero-Dynamic</h3>
+                <p>Sculpted for efficiency without compromising the rugged stance of a true off-roader.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Tech-Ready</h3>
+                <p>Seamlessly integrated technology that keeps you connected while you disconnect.</p>
+            </div>
+        </section>
+
+        <!-- Performance Stats -->
+        <section class="performance">
+            <h2 class="section-title">UNLEASHED PERFORMANCE</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">200</span>
+                    <span class="stat-label">BHP Power</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">400</span>
+                    <span class="stat-label">Nm Torque</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">4x4</span>
+                    <span class="stat-label">Low Range</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA / Footer -->
+        <footer class="footer">
+            <h2>READY TO EVOLVE?</h2>
+            <button class="cta-button">Reserve Yours</button>
+            <div class="footer-links">
+                <a href="#">Specs</a>
+                <a href="#">Gallery</a>
+                <a href="#">Contact</a>
+            </div>
+            <p class="copyright">&copy; 2026 JEEP REVEAL. Concept Design.</p>
+        </footer>
+
+    </div>
+
+    <!-- Audio / Interactive Elements (Optional placeholders) -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
